@@ -10,7 +10,7 @@ authors:
 - family-names: "Ağralı"
   given-names: "Semra"
   orcid: "https://orcid.org/0000-0002-5735-3275"
-title: "Github repository for 'A Novel Decomposition-Based Exact Solution Approach for Lot-sizing and Scheduling Problem' "
+title: "Github repository for 'A Logic-Based Benders Decomposition Approach for General Lot-Sizing and Scheduling Problem with Sequence-Dependent Setup Costs' "
 version: 1.0.0
 date-released: 2025-04-17
 url: "https://github.com/eyupensarisik/GLSP"
